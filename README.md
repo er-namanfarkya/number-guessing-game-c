@@ -20,7 +20,7 @@ Make sure you have a C compiler like **GCC** installed on your system.
 ### Steps
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/er-namanfarkya/number-guessing-game-c.git
    ```
 2. **Navigate to the project directory:**
    ```bash
